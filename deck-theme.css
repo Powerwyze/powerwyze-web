@@ -71,7 +71,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* Home hero: ink band with the video in a white frame and a lime offset */
 .showreel-hero{background:var(--pw-ink)}
 .hero-content h1{font-weight:600;letter-spacing:-.065em}
-.hero-content .eyebrow{color:var(--pw-cream);letter-spacing:.14em;text-transform:uppercase}
+.hero-content .eyebrow,.video-home .hero-content .eyebrow{color:var(--pw-cream);letter-spacing:.14em;text-transform:uppercase}
 .hero-bottom p{color:#C9C4BA}
 .hero-explore{border-bottom:1px solid #6E6A63}
 .hero-explore:hover{color:var(--pw-lime);border-color:var(--pw-lime)}
