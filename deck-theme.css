@@ -98,6 +98,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .station-cutout{background:var(--pw-paper);border:12px solid var(--pw-paper);box-shadow:18px 18px 0 var(--pw-ink);overflow:visible}
 .station-badge{background:var(--pw-coral);color:var(--pw-ink);border:3px solid var(--pw-ink);font-family:var(--font-display);font-weight:800;right:-22px;top:-22px}
 .feature-tags span{border:2px solid var(--pw-ink);font-weight:600;font-size:12px;padding:8px 16px}
+.dark-section .feature-tags span,.selected-work .feature-tags span{border-color:var(--pw-lime);color:var(--pw-lime)}
 
 /* Experience cards: framed photos with a lime offset */
 .experience-image{background:var(--pw-paper);border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
