@@ -243,6 +243,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 }
 @media(max-width:800px){
  .video-home .hero-media{position:relative;right:auto;top:auto;width:min(calc(100% - 64px),340px);height:auto;aspect-ratio:9/16;margin:28px auto 6px;border-width:6px;box-shadow:8px 8px 0 var(--pw-lime)}
+ .video-home .showreel-hero{height:auto;max-height:none}
+ .video-home .hero-media{margin-top:68px}
+ .video-home .video-toggle{top:16px;right:20px}
  .video-home .hero-content h1,.video-home .hero-bottom .hero-summary{max-width:100%}
  .video-home .selected-work{padding-top:110px}
  .selected-work::before{font-size:13px;padding:13px 0}
