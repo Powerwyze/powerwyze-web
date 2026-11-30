@@ -100,9 +100,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .feature-tags span{border:2px solid var(--pw-ink);font-weight:600;font-size:12px;padding:8px 16px}
 
 /* Experience cards: framed photos with a lime offset */
-.experience-image{background:var(--pw-paper);border:10px solid var(--pw-paper);box-shadow:14px 14px 0 var(--pw-lime);outline:2px solid var(--pw-ink);outline-offset:0}
+.experience-image{background:var(--pw-paper);border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
 .exp-1 .experience-image{background:var(--pw-paper)}
-.exp-3 .experience-image{background:var(--pw-ink);border-color:var(--pw-paper)}
+.exp-3 .experience-image{background:var(--pw-ink)}
 .experience-card:hover .experience-image{box-shadow:14px 14px 0 var(--pw-coral)}
 .category-index{background:var(--pw-lime);color:var(--pw-ink);border:2px solid var(--pw-ink);border-radius:0;font-family:var(--font-display);font-weight:800;letter-spacing:.12em}
 .experience-caption h3{font-weight:800}
@@ -110,17 +110,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .experience-grid{gap:60px 40px}
 
 /* Trusted-by band, with the deck's ticker above it */
-.trusted-section{background:var(--pw-paper);border-bottom:2px solid var(--pw-ink);position:relative;padding-top:150px}
-.trusted-section::before{content:"AI PHOTOBOOTHS \2605  CUSTOM GIFTS \2605  LIVE PRINTING \2605  SMART STATIONS \2605  BRAND EXPERIENCES \2605  AI PHOTOBOOTHS \2605  CUSTOM GIFTS \2605  LIVE PRINTING \2605  SMART STATIONS \2605  BRAND EXPERIENCES";position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;background:var(--pw-ink);color:var(--pw-lime);font-family:var(--font-display);font-weight:800;font-size:15px;letter-spacing:.22em}
+.trusted-section{background:var(--pw-paper);border-bottom:2px solid var(--pw-ink)}
 .trusted-section h2{font-weight:800}
 .trusted-grid li{background:var(--pw-cream);border:2px solid var(--pw-rule);min-height:120px}
 .trusted-grid img{filter:grayscale(1) contrast(1.1)}
 .brand-wordmark{font-family:var(--font-display);font-weight:800;color:var(--pw-ink)}
 
+
+/* Ticker band between the hero and the event gallery, as in the deck. Decorative only. */
+.selected-work{position:relative;padding-top:180px}
+.selected-work::before{content:"AI PHOTOBOOTHS \2605  CUSTOM GIFTS \2605  LIVE PRINTING \2605  SMART STATIONS \2605  BRAND EXPERIENCES \2605  AI PHOTOBOOTHS \2605  CUSTOM GIFTS \2605  LIVE PRINTING \2605  SMART STATIONS \2605  BRAND EXPERIENCES" / "";position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;background:var(--pw-lime);color:var(--pw-ink);font-family:var(--font-display);font-weight:800;font-size:15px;letter-spacing:.22em}
+.hero-content .eyebrow{letter-spacing:.06em;font-size:13px}
+
 /* Snap. Choose. Share. */
 .personalization-section{background:var(--pw-cream)}
 .flow-step{font-family:var(--font-display);font-weight:800;color:var(--pw-coral-text);letter-spacing:.12em}
-.guest-photo,.result-photo{border:10px solid var(--pw-paper);box-shadow:14px 14px 0 var(--pw-lime);outline:2px solid var(--pw-ink)}
+.guest-photo,.result-photo{border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
 .flow-station{border:4px solid var(--pw-paper);box-shadow:6px 6px 0 var(--pw-ink)}
 .flow-choices:before,.flow-result:before,.flow-down{color:var(--pw-coral)}
 .sample-question{background:var(--pw-paper);border:2px solid var(--pw-ink)}
@@ -152,10 +157,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .large-number{font-family:var(--font-display);font-weight:800;color:var(--pw-coral-text);border-bottom:2px solid var(--pw-ink)}
 .three-cols h3{font-weight:800}
 .project-video,.split-video{background:var(--pw-paper);border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
-.split-content>img{background:var(--pw-paper);border:10px solid var(--pw-paper);outline:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
+.split-content>img{background:var(--pw-paper);border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
 .project-detail .project-tag{color:var(--pw-coral-text)!important;font-family:var(--font-display);font-weight:800}
 .media-label{font-family:var(--font-display);font-weight:700;color:var(--pw-muted)}
-.team-grid img{border:10px solid var(--pw-paper);outline:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
+.team-grid img{border:2px solid var(--pw-ink);box-shadow:14px 14px 0 var(--pw-lime)}
 .station-concept-card{background:var(--pw-paper);border:2px solid var(--pw-ink)}
 .station-concept-card figcaption{background:var(--pw-paper);border-top:2px solid var(--pw-ink)}
 .station-concept-label{font-family:var(--font-display);font-weight:800;color:var(--pw-coral-text)}
@@ -202,11 +207,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 /* Phones: keep the offsets inside the screen */
 @media(max-width:800px){
- .experience-image,.guest-photo,.result-photo,.team-grid img,.split-content>img{box-shadow:8px 8px 0 var(--pw-lime);border-width:6px}
+ .experience-image,.guest-photo,.result-photo,.team-grid img,.split-content>img{box-shadow:8px 8px 0 var(--pw-lime)}
  .project-video,.split-video,.event-request-frame{box-shadow:8px 8px 0 var(--pw-lime)}
  .station-cutout{box-shadow:10px 10px 0 var(--pw-ink);border-width:8px}
  .station-badge{right:-8px;top:-14px}
- .trusted-section{padding-top:115px}
- .trusted-section::before{height:52px;font-size:12px;justify-content:flex-start;padding-left:20px}
+ .video-home .selected-work{padding-top:110px}
+ .selected-work::before{height:52px;font-size:12px;justify-content:flex-start;padding-left:20px}
 }
 @media(prefers-reduced-motion:reduce){.experience-card:hover .experience-image{box-shadow:14px 14px 0 var(--pw-lime)}}
