@@ -255,3 +255,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
  .selected-work::before{animation:none}
  .experience-card:hover,.event-showcase .work-card:hover,.video-grid>figure:hover,.station-concept-card:hover{transform:none}
 }
+
+/* Real photos */
+.exp-0 .experience-image img{width:100%;max-width:100%;object-fit:cover;object-position:center 28%}
+.station-cutout img{object-fit:cover}
+.flow-station{object-fit:cover;object-position:center top}
