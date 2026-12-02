@@ -265,3 +265,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .flow-station{object-fit:cover;object-position:center top}
 .guest-photo img,.result-photo img{width:100%;left:0;object-fit:cover;object-position:center}
 .result-photo img{left:0}
+/* Trusted-by: center a short last row */
+.trusted-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.trusted-grid li{flex:0 0 calc((100% - 60px)/4)}
+@media(max-width:800px){.trusted-grid{gap:14px}.trusted-grid li{flex:0 0 calc((100% - 14px)/2)}}
