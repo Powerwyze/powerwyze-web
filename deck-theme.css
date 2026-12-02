@@ -263,3 +263,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .exp-0 .experience-image img{width:100%;max-width:100%;object-fit:cover;object-position:center 28%}
 .station-cutout img{object-fit:cover}
 .flow-station{object-fit:cover;object-position:center top}
+.guest-photo img,.result-photo img{width:100%;left:0;object-fit:cover;object-position:center}
+.result-photo img{left:0}
