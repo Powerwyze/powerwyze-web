@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
     {
@@ -59,7 +59,22 @@
       "permanent": true
     },
     {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/products",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/products.html",
       "destination": "/",
       "permanent": true
     },
@@ -72,9 +87,91 @@
       "source": "/projects.html",
       "destination": "/#our-work",
       "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/ambassadors.html",
+      "destination": "/ambassadors",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-gifting.html",
+      "destination": "/corporate-gifting",
+      "permanent": true
+    },
+    {
+      "source": "/experiences.html",
+      "destination": "/experiences",
+      "permanent": true
+    },
+    {
+      "source": "/experiences/ai-photo.html",
+      "destination": "/experiences/ai-photo",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/thanks.html",
+      "destination": "/thanks",
+      "permanent": true
+    },
+    {
+      "source": "/products/robokiosk.html",
+      "destination": "/products/robokiosk",
+      "permanent": true
     }
   ],
   "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/ambassadors",
+      "destination": "/ambassadors.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/corporate-gifting",
+      "destination": "/corporate-gifting.html"
+    },
+    {
+      "source": "/experiences",
+      "destination": "/experiences.html"
+    },
+    {
+      "source": "/experiences/ai-photo",
+      "destination": "/experiences/ai-photo.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
     {
       "source": "/thanks",
       "destination": "/thanks.html"
@@ -82,6 +179,10 @@
     {
       "source": "/thanks/",
       "destination": "/thanks.html"
+    },
+    {
+      "source": "/products/robokiosk",
+      "destination": "/products/robokiosk.html"
     }
   ],
   "headers": [
