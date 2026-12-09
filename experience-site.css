@@ -78,4 +78,8 @@ h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3,h4{font-family:var(--font-display);font-w
 .event-request-frame{display:block;width:100%;height:1800px;border:0;background:#fff}
 .event-request-embed>.small-note{margin-top:18px}
 .event-request-embed>.small-note a{text-decoration:underline}
-@media(max-width:800px){.jotform-contact-layout{grid-template-columns:1fr;gap:30px}.event-request-frame{height:1900px}.event-request-intro{align-items:flex-start;flex-direction:column;gap:10px}}
+.station-quote{margin-top:8px}
+.station-quote .event-request-frame{height:2800px}
+.jotform-refresh{display:grid;gap:12px;margin:0 0 16px}
+.jotform-refresh[hidden]{display:none}
+@media(max-width:800px){.jotform-contact-layout{grid-template-columns:1fr;gap:30px}.event-request-frame{height:1900px}.station-quote .event-request-frame{height:3200px}.event-request-intro{align-items:flex-start;flex-direction:column;gap:10px}}

@@ -1,7 +1,7 @@
 // Ambassador page interactions
 // - GSAP reveal on scroll
 // - Header / mobile nav
-// - Form POSTs natively to FormSubmit (https://formsubmit.co/wyzer@powerwyze.com)
+// - The application is the embedded Jotform (form 263423130576049)
 
 (function () {
   const header = document.querySelector('[data-header]');
